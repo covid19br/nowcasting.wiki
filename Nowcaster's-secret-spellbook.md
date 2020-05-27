@@ -6,7 +6,7 @@ _Documentação de como rodar códigos, e outros_
 ## Rotinas para gerar produtos atuais
 
 ### Nowcasting de DRS a partir dos dados do estado de SP
-**Automático**: input: Pedro coloca base no repo privado estado_SP, robô roda o `central_covid:` `scripts/auto_DRS_nowcast_report.sh` que:
+**Automático**: input: Pedro coloca base SIVEP no repo privado estado_SP, robô roda o `central_covid:` `scripts/auto_DRS_nowcast_report.sh` que:
 * converte o cabeçalho da base e renomeia o arquivo de dados
 * roda nowcasting pra cada DRS
 * gera relatório com plots
