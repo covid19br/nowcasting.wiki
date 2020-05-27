@@ -61,3 +61,6 @@ git add dados/$munpath/tabelas_nowcasting_para_grafico/*2020_05_25.csv web/$munp
 git commit -m "outputs e plots município SP-São Paulo"
 git push
 ```
+### Nowcasting para Campinas-SP
+
+Consultar as instruções no [README.md do repositório de Campinas](https://github.com/covid19br/municipio_campinas). É necessário uma cópia local do meta-repo e do repo nowcasting. 
