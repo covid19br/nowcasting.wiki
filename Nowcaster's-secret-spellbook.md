@@ -1,5 +1,3 @@
-# Wiki de uso interno do Observatório
-
 _Documentação de como rodar códigos, e outros_
 
 
