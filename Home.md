@@ -4,7 +4,8 @@
 
 ## Nowcasting
 * Detalhes sobre o método, os scripts e a estrutura do repo [neste README](https://github.com/covid19br/nowcasting/blob/master/README.md) (**TO DO**: atualizar documentação do `update_nowcasting.R` e incluir descrição do `update_projecao_leitos.R`)
-* Estrutura dos arquivos de output do nowcasting: veja os [detalhes](https://github.com/covid19br/covid19br.github.io/blob/master/dados/municipio_SP/README.md) (**TO DO**: documentar formato de saída dos arquivos em `tabelas_nowcasting_para_grafico`)
+* Estrutura dos arquivos de output do nowcasting: veja os [detalhes](https://github.com/covid19br/covid19br.github.io/blob/master/dados/municipio_SP/README.md)
+* Formato de saída das tabelas em `tabelas_nowcasting_para_grafico`: veja [aqui](https://github.com/covid19br/nowcasting/blob/master/dados_processados/nowcasting/municipios/SP/Sao_Paulo/tabelas_nowcasting_para_grafico/README.md) <!--ö isto vai mudar de localização-->
 * Rotinas para gerar produtos específicos são detalhadas no [Nowcaster's secret spellbook](wiki/Nowcaster's-secret-spellbook).
 
 ## Site
