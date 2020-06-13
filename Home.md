@@ -1,6 +1,10 @@
 ## Dados e códigos
 * Estão estruturados em um meta-repo - detalhes [aqui](https://github.com/covid19br/central_covid/blob/master/README.md). 
 * Essa estrutura é usada pela equipe pra manter todas as fontes de dados atualizadas, mas para um usuário ocasional, apenas o repo `nowcasting` é essencial.
+* As funções compartilhadas são mantidas na pasta `fct/`, e concatenadas em `_src/funcoes.R` com o comando
+```
+for f in fct/*.R; do cat $f; echo; done > _src/funcoes.R
+```
 
 ## Nowcasting
 * Detalhes sobre o método, os scripts e a estrutura do repo [neste README](https://github.com/covid19br/nowcasting/blob/master/README.md) (**TO DO**: atualizar documentação do `update_nowcasting.R` e incluir descrição do `update_projecao_leitos.R`)
