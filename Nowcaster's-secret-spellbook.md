@@ -15,9 +15,9 @@ Para rodar na mão (sem alterar repos): a partir da pasta `nowcasting`:
 * fazendo pra Grande SP (geocode 1)
 * usando base de dados de 2020_05_25
 ```
-datafolder="../dados/estado_SP/SRAG_hospitalizados"
-Rscript update_nowcasting.R --dir $datafolder/dados --escala drs --sigla SP --geocode 1 --dataBase 2020_05_25 --outputDir $datafolder/outputs --trim 5
-Rscript update_nowcasting.R --dir $datafolder/dados --escala drs --sigla SP --geocode 1 --dataBase 2020_05_25 --outputDir $datafolder/outputs --trim 5 --plot TRUE
+datafolder="../dados/estado_SP/SRAG_hospitalizados/"
+Rscript update_nowcasting.R --dir $datafolder/dados --escala drs --sigla SP --geocode 1 --dataBase 2020_05_25 --outputDir $datafolder/outputs --trim 5 --ncores NULL
+Rscript update_nowcasting.R --dir $datafolder/dados --escala drs --sigla SP --geocode 1 --dataBase 2020_05_25 --outputDir $datafolder/outputs --trim 5 --ncores NULL --plot TRUE
 ```
 Pra gerar o relatório, vá pra pasta no repo `estado_SP`: `estado_SP/SRAG_hospitalizados/reports/` e rode:
 ```
